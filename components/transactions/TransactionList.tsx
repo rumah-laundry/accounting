@@ -65,9 +65,8 @@ export default function TransactionList({ transactions, type, onRefresh }: Trans
   const getCategoryLabel = (category?: string) => {
     if (!category) return '-';
     const labels: Record<string, string> = {
-      laundry: 'Cuci Pakaian',
-      dry_cleaning: 'Dry Cleaning',
-      iron_only: 'Setrika',
+      sales: 'Penjualan Produk',
+      services: 'Jasa',
       operational: 'Operasional',
       salary: 'Gaji',
       rent: 'Sewa',

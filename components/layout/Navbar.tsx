@@ -27,7 +27,7 @@ export default function Navbar() {
                 <span className="text-white font-bold text-lg">A</span>
               </div>
               <span className="font-bold text-xl text-gray-800 hidden sm:block">
-                Rumah Laundry
+                Accounting
               </span>
             </Link>
           </div>

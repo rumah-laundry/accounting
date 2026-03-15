@@ -29,7 +29,7 @@ Menyimpan data pemasukan harian.
 - `amount`: Jumlah pemasukan
 - `payment_method`: Metode pembayaran (cash, transfer, qris, other)
 - `description`: Keterangan tambahan
-- `category`: Kategori (laundry, dry_cleaning, iron_only, other)
+- `category`: Kategori (sales, services, other)
 
 ### Tabel: `daily_expenses`
 Menyimpan data pengeluaran harian.

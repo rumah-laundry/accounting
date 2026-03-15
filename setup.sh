@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Setting up Rumah Laundry Accounting..."
+echo "🚀 Setting up Accounting..."
 echo ""
 
 # Check if .env.local exists

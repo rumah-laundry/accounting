@@ -52,7 +52,6 @@ export type ExpenseCategory =
   | 'other';
 
 export type IncomeCategory =
-  | 'laundry'
-  | 'dry_cleaning'
-  | 'iron_only'
+  | 'sales'
+  | 'services'
   | 'other';

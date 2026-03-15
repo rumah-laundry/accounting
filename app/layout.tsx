@@ -14,8 +14,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Rumah Laundry - Accounting",
-  description: "Aplikasi pencatatan keuangan untuk Rumah Laundry",
+  title: "Accounting",
+  description: "Aplikasi pencatatan keuangan",
   manifest: "/manifest.json",
   icons: {
     apple: "/icon-192x192.png",

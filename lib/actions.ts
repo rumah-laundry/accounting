@@ -101,7 +101,7 @@ export async function addDailyIncome(data: DailyIncome) {
       data.amount,
       data.payment_method || 'cash',
       sanitizedDescription,
-      data.category || 'laundry'
+      data.category || 'sales'
     ];
 
     await query(sql, params);

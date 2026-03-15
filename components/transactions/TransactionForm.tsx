@@ -22,7 +22,7 @@ export default function TransactionForm({ type, onSuccess, onCancel }: Transacti
     amount: '',
     payment_method: 'cash',
     description: '',
-    category: type === 'income' ? 'laundry' : 'operational',
+    category: type === 'income' ? 'sales' : 'operational',
   });
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -67,7 +67,7 @@ export default function TransactionForm({ type, onSuccess, onCancel }: Transacti
           amount: '',
           payment_method: 'cash',
           description: '',
-          category: type === 'income' ? 'laundry' : 'operational',
+          category: type === 'income' ? 'sales' : 'operational',
         });
         onSuccess?.();
       } else {
@@ -81,9 +81,8 @@ export default function TransactionForm({ type, onSuccess, onCancel }: Transacti
   };
 
   const incomeCategories = [
-    { value: 'laundry', label: 'Cuci Pakaian' },
-    { value: 'dry_cleaning', label: 'Dry Cleaning' },
-    { value: 'iron_only', label: 'Setrika Saja' },
+    { value: 'sales', label: 'Penjualan Produk' },
+    { value: 'services', label: 'Jasa' },
     { value: 'other', label: 'Lainnya' },
   ];
 
@@ -122,7 +121,7 @@ export default function TransactionForm({ type, onSuccess, onCancel }: Transacti
       {type === 'income' ? (
         <Input
           label="Sumber Pendapatan"
-          placeholder="Contoh: Cuci Pakaian - Customer A"
+          placeholder="Contoh: Penjualan Produk A"
           value={formData.source}
           onChange={(e) => setFormData({ ...formData, source: e.target.value })}
           required
@@ -130,7 +129,7 @@ export default function TransactionForm({ type, onSuccess, onCancel }: Transacti
       ) : (
         <Input
           label="Jenis Pengeluaran"
-          placeholder="Contoh: Pembelian Detergen"
+          placeholder="Contoh: Pembelian Perlengkapan"
           value={formData.expense_type}
           onChange={(e) => setFormData({ ...formData, expense_type: e.target.value })}
           required

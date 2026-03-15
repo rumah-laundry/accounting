@@ -1,4 +1,4 @@
--- Database Schema for Accounting Rumah Laundry
+-- Database Schema for Accounting
 -- Run this script to initialize the database
 
 CREATE DATABASE IF NOT EXISTS accounting_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -12,7 +12,7 @@ CREATE TABLE IF NOT EXISTS daily_income (
     amount DECIMAL(15, 2) NOT NULL,
     payment_method ENUM('cash', 'transfer', 'qris', 'other') DEFAULT 'cash',
     description TEXT,
-    category VARCHAR(50) DEFAULT 'laundry',
+    category VARCHAR(50) DEFAULT 'sales',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     INDEX idx_date (date),
@@ -59,7 +59,8 @@ CREATE TABLE IF NOT EXISTS budget_categories (
 
 -- Insert default budget categories
 INSERT INTO budget_categories (name, category_type, monthly_budget) VALUES
-('Pendapatan Laundry', 'income', 0),
+('Penjualan Produk', 'income', 0),
+('Jasa', 'income', 0),
 ('Pendapatan Lainnya', 'income', 0),
 ('Gaji Karyawan', 'expense', 0),
 ('Sewa Tempat', 'expense', 0),

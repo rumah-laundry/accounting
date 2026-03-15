@@ -1,6 +1,6 @@
 -- Migration 001: Initial Schema
 -- Created: 2026-03-15
--- Description: Create initial database tables for Rumah Laundry Accounting
+-- Description: Create initial database tables for Accounting
 
 -- Create database if not exists
 CREATE DATABASE IF NOT EXISTS accounting_db
@@ -14,11 +14,11 @@ USE accounting_db;
 CREATE TABLE IF NOT EXISTS daily_income (
     id INT AUTO_INCREMENT PRIMARY KEY,
     date DATE NOT NULL COMMENT 'Tanggal transaksi',
-    source VARCHAR(100) NOT NULL COMMENT 'Sumber pemasukan (contoh: Cuci Pakaian - Customer A)',
+    source VARCHAR(100) NOT NULL COMMENT 'Sumber pemasukan (contoh: Penjualan Produk - Customer A)',
     amount DECIMAL(15, 2) NOT NULL COMMENT 'Jumlah pemasukan dalam Rupiah',
     payment_method ENUM('cash', 'transfer', 'qris', 'other') DEFAULT 'cash' COMMENT 'Metode pembayaran',
     description TEXT COMMENT 'Keterangan tambahan',
-    category VARCHAR(50) DEFAULT 'laundry' COMMENT 'Kategori: laundry, dry_cleaning, iron_only, other',
+    category VARCHAR(50) DEFAULT 'sales' COMMENT 'Kategori: sales, services, other',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
 
@@ -90,9 +90,8 @@ CREATE TABLE IF NOT EXISTS budget_categories (
 
 -- Insert default categories
 INSERT INTO budget_categories (name, category_type, monthly_budget) VALUES
-('Pendapatan Laundry', 'income', 0),
-('Pendapatan Dry Cleaning', 'income', 0),
-('Pendapatan Setrika', 'income', 0),
+('Penjualan Produk', 'income', 0),
+('Jasa', 'income', 0),
 ('Pendapatan Lainnya', 'income', 0),
 ('Gaji Karyawan', 'expense', 0),
 ('Sewa Tempat', 'expense', 0),

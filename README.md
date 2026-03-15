@@ -1,6 +1,6 @@
-# Rumah Laundry Accounting
+# Accounting
 
-Aplikasi pencatatan keuangan sederhana untuk Rumah Laundry menggunakan Next.js dan MySQL.
+Aplikasi pencatatan keuangan sederhana menggunakan Next.js dan MySQL.
 
 ## Fitur
 
@@ -97,9 +97,8 @@ Aplikasi ini adalah PWA yang bisa di-install:
 ## Kategori
 
 ### Pemasukan
-- Cuci Pakaian (laundry)
-- Dry Cleaning (dry_cleaning)
-- Setrika Saja (iron_only)
+- Penjualan Produk (sales)
+- Jasa (services)
 - Lainnya (other)
 
 ### Pengeluaran
